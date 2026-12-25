@@ -153,6 +153,35 @@
       "changelog": {
         "en": "The mod has a new name: **SuperGTA** (it was \"Superman by DannyMZ\"). Same mod, same settings. This update makes it much easier to install, brings the whole police and the military after you, and smooths out flight, the laser and the punches.\r\n\r\n## New: one installer, and only VISE\r\n\r\n- **ViceHook is no longer needed.** Everything runs on VISE now.\r\n- Unpack the zip and double click **INSTALL.cmd**. It finds your game, installs VISE if you have none or an old one, takes the old version of this mod out, puts this one in and checks every file.\r\n- **REMOVE.cmd** takes the mod out again. Your…"
       }
+    },
+    {
+      "version": "1.2.1",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/iDannyMZ/SuperGTA/releases/download/v1.2.1/SuperGTA-v1.2.1-by-DannyMZ.zip",
+        "sha256": "8d6967b4281c1591c53be2b51282d5d3a47de99d02887a9573c91eb3788efb3d",
+        "size": 29525004
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "packages/**",
+          "to": "{exe}/packages/"
+        },
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/superman_settings.ini"
+      ],
+      "changelog": {
+        "en": "## New\r\n- **Glowing red eyes** are now in the public version. Press 2 to switch them on or off. You can change the key under Keys, or give them a controller button under Controller. They also glow while you use heat vision.\r\n\r\n## Changed\r\n- The fast flight pose **Both fists ahead** is the one from v1.1.0 again.\r\n\r\n## Fixed\r\n- The laser no longer gets a big glow when night falls, or when you walk indoors, while you are holding it.\r\n- With Super HP on, throwing a car could kill him at once, even with full health. It no longer does.\r\n- Trams and metro trains can be punched properly: he hits the vehicle itself, not the people inside.\r\n- The small mod name at the bottom left only shows while the "
+      }
     }
   ]
 }
